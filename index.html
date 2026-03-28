@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing & E-Business Study Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #334155; line-height: 1.6; margin: 0; padding: 0; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+        .content-card { background: white; border-radius: 12px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); margin-bottom: 2rem; padding: 1.5rem; }
+        h1, h2, h3 { color: #0f172a; font-weight: bold; }
+        h1 { text-align: center; border-bottom: 4px solid #1d4ed8; padding-bottom: 10px; margin-bottom: 40px; font-size: 2.2rem; }
+        h2 { color: #1d4ed8; border-left: 5px solid #1d4ed8; padding-left: 15px; margin-top: 3rem; font-size: 1.75rem; }
+        h3 { margin-top: 0; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px; font-size: 1.4rem; }
+        p { margin-bottom: 1rem; }
+        ul { margin-bottom: 1.5rem; padding-left: 1.5rem; }
+        li { margin-bottom: 0.5rem; }
+        canvas { max-height: 250px; width: 100% !important; }
+        .mermaid { display: flex; justify-content: center; background-color: #f1f5f9; border-radius: 8px; padding: 10px; margin-bottom: 15px; }
+        svg text { font-family: 'Inter', sans-serif; }
+
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            h1 { font-size: 1.75rem; }
+            h2 { font-size: 1.4rem; }
+            .content-card { padding: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Digital Marketing & E-Business</h1>
+
+    <!-- UNIT 1 -->
+    <h2>Unit 1: Fundamentals of Digital Marketing & E-Business</h2>
+    
+    <div class="content-card">
+        <h3>Introduction to Digital Marketing</h3>
+        <p>Definition: Digital marketing refers to the use of any digital channels, such as websites, mobile devices, social media, and search engines, by a business to market or promote its products and services to consumers.</p>
+        <p>Evolution: The term was first used in the 1990s with the advent of the internet and Web 1.0, which allowed users to find information but not share it. The first clickable banner went live in 1993, and major search engines like Yahoo and Google launched in the mid-to-late 1990s. The 2000s brought social media (LinkedIn, Facebook) and mobile text marketing, while today, the industry is driven by mobile devices, social networking, and influencer marketing.</p>
+        <p>Scope: The scope of digital marketing is vast and includes paid search (PPC), organic search (SEO), email marketing campaigns, content marketing, social media marketing, webinars, and podcasts.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Traditional Marketing vs. Digital Marketing</h3>
+        <ul>
+            <li>Communication: Traditional marketing provides one-way delayed communication, whereas digital marketing provides immediate, two-way interaction.</li>
+            <li>Audience & Reach: Traditional marketing is limited to specific geographic regions and reaches a limited audience. Digital marketing reaches a massive, international audience and allows marketers to micro-segment audiences based on age, behavior, and interests.</li>
+            <li>Cost & ROI: Traditional marketing is more expensive and generally yields a low Return on Investment (ROI). Digital marketing is highly cost-effective and offers a high ROI.</li>
+            <li>Measurement: Traditional marketing provides non-measurable results, while digital marketing allows businesses to track and measure campaign performance accurately.</li>
+        </ul>
+    </div>
+
+    <div class="content-card">
+        <h3>Core Concepts of E-Business</h3>
+        <p>Definition: E-business is the practice of conducting business online via the Internet, extranet, web, or a mix of these. It includes purchasing and selling, providing customer service, handling payments, overseeing supply chain management, and collaborating with partners.</p>
+        <p>Importance: E-business allows companies to reach a global market without physical constraints, operate 24/7 to boost customer convenience, and achieve cost savings through process automation.</p>
+        <p>Types of E-Business Models:</p>
+        <ul>
+            <li>B2C (Business-to-Consumer): Selling goods directly to end consumers, such as Amazon or clothing brands like ASOS.</li>
+            <li>B2B (Business-to-Business): Transactions and collaborations between two or more firms, such as Alibaba connecting businesses with suppliers.</li>
+            <li>C2B (Consumer-to-Business): Consumers offer goods, skills, or services to companies, commonly seen on freelance platforms like Fiverr and Upwork.</li>
+            <li>C2C (Consumer-to-Consumer): Consumers buy and sell with other consumers via third-party marketplaces, like eBay or Craigslist.</li>
+        </ul>
+    </div>
+
+    <div class="content-card">
+        <h3>Advantages, Limitations, and Challenges</h3>
+        <ul>
+            <li>Advantages: E-business lowers operational expenses by removing the need for physical stores, expands market growth globally, offers adaptable work-from-anywhere flexibility, and provides highly targeted promotion.</li>
+            <li>Limitations (E-Business): Significant risks include cybersecurity threats (hacking, data breaches), an excessive dependence on internet technology that can halt operations if it fails, and incredibly tough online competition.</li>
+            <li>Challenges (Digital Marketing): Marketers struggle to keep pace with daily technological changes, algorithm updates, and the need to create fresh, engaging content regularly. Other challenges include ensuring content is mobile-friendly, generating permanent leads, navigating budget constraints, and dealing with unpredictable consumer buying behavior.</li>
+        </ul>
+    </div>
+
+    <div class="content-card">
+        <h3>Overview of Digital Customer Behavior</h3>
+        <p>Digital consumer behavior is driven by access to vast information, as buyers check product reviews and comparison sites before purchasing. Social media heavily influences purchasing choices through influencer endorsements and trends. The widespread use of smartphones has driven mobile commerce growth, while digital wallets and UPI have simplified the payment process. Furthermore, AI-driven personalization keeps customers engaged by offering highly relevant product suggestions.</p>
+    </div>
+
+    <!-- UNIT 2 -->
+    <h2>Unit 2: Digital Marketing Tools & Techniques</h2>
+    
+    <div class="content-card">
+        <h3>Search Engine Optimization (SEO)</h3>
+        <p>Definition: SEO is the systematic process of improving a website so it appears higher in organic (unpaid) search engine results for relevant user queries.</p>
+        <p>On-Page Techniques: These are optimizations applied directly to the website. They include creating clear title tags and meta descriptions to improve click-through rates, using clean URL structures, organizing content with proper headings (H1, H2), utilizing keyword optimization, ensuring high-quality content, compressing images, and establishing internal linking.</p>
+        <p>Off-Page Techniques: Actions taken outside the website to build its authority and reputation. Major strategies include backlink building (getting links from reputable sites), social media sharing, guest blogging, and managing online reviews.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Search Engine Marketing (SEM) and Pay-Per-Click (PPC)</h3>
+        <p>SEM: A paid marketing approach that increases visibility on Search Engine Result Pages (SERPs) through advertisements. SEM features instant visibility, highly targeted audience reach, full budget control, and measurable results.</p>
+        <p>PPC Campaigns: An online advertising model where advertisers only pay a fee when a user actually clicks their ad. The process involves researching keywords, setting a bid amount, entering search engine auctions, and tracking analytics. PPC offers rapid traffic generation, strong purchase intent targeting, and precise ROI tracking.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Social Media Marketing (SMM)</h3>
+        <p>Definition: Using platforms to promote brands, products, and connect directly with users to build long-term relationships.</p>
+        <p>Platforms: Facebook is ideal for communities and groups; Instagram is meant for visual marketing (reels/images); LinkedIn caters to B2B and professional branding; and Twitter (X) is useful for short, trending updates.</p>
+        <p>Strategies & Engagement: Effective SMM requires content planning, consistent posting, target audience alignment, and running promotional activities. User engagement is measured through likes, comments, shares, and interactive features like polls and live videos.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Content Marketing</h3>
+        <p>Definition: Creating and sharing valuable, relevant, and consistent content to attract an audience without directly selling to them.</p>
+        <p>Value-Driven Content: Content that solves problems, answers questions, or teaches something meaningful (e.g., tutorials, checklists, FAQs). Common formats include written blogs, engaging videos, highly shareable infographics, and detailed e-books used for lead generation.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Email Marketing and Affiliate Marketing Basics</h3>
+        <p>Email Marketing: Sending promotional messages, newsletters, and updates directly to a customer's inbox. Key components include building a targeted audience list, writing engaging subject lines, crafting relevant content, and adding a strong Call-to-Action (CTA). It is highly prized for its automation capabilities, scalability, and high ROI.</p>
+        <p>Affiliate Marketing: A performance-based digital strategy where individuals (affiliates) earn a commission by promoting another company's products via trackable links. If a customer clicks the link and makes a purchase, the merchant pays the affiliate a fixed amount or percentage of the sale.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Web Analytics: Google Analytics & Measuring Campaign Performance</h3>
+        <p>Web Analytics: The process of collecting and analyzing website data to understand user behavior, such as how visitors arrive and what actions they take.</p>
+        <p>Google Analytics: A dominant tool that tracks crucial metrics like Users & Sessions (unique visitors and total visits), Page Views & Session Duration (engagement levels), Bounce Rate (users who leave after one page), Traffic Sources (where users came from), and Conversion Rate (how many completed a goal). This data allows businesses to measure the ROI and success of their marketing campaigns.</p>
+    </div>
+
+    <!-- UNIT 3 -->
+    <h2>Unit 3: E-Business Strategies & Applications</h2>
+    
+    <div class="content-card">
+        <h3>Designing Effective E-Business Strategies</h3>
+        <p>Definition: An e-business strategy is a long-term plan defining how a business uses digital technology and internet platforms to achieve goals like increasing visibility, reducing costs, and boosting sales.</p>
+        <p>Key Components: To be effective, the strategy must ensure vision and mission alignment, conduct market analysis, define a unique value proposition, set up technology infrastructure (CRMs, apps), establish a marketing plan, offer customer service (chatbots), and utilize measurement metrics.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Online Business Models and Revenue Generation Methods</h3>
+        <p>Online Business Models: This dictates how an organization creates and delivers value digitally. Aside from the standard B2B, B2C, C2C, and C2B models, there is B2G (Business to Government) where firms provide solutions to government entities. Emerging models include the Freemium Model (basic services are free, advanced features cost money), Subscription Model (recurring payments for continuous access), On-Demand Model (instant service via apps like Uber), and Marketplace Model (connecting buyers and sellers like Amazon).</p>
+        <p>Revenue Generation Methods: This refers to the exact ways a business earns its income online. Common methods are:</p>
+        <ul>
+            <li>Direct Sales: Selling products directly via e-commerce.</li>
+            <li>Subscription Fees: Earning regular payments from members.</li>
+            <li>Advertising: Earning money by displaying ads on platforms.</li>
+            <li>Affiliate Marketing: Making a commission from promoting external products.</li>
+            <li>Transaction Fees: Charging a commission per user transaction (e.g., payment gateways).</li>
+            <li>Freemium Model: Upselling premium features to free users.</li>
+            <li>Data Monetization: Generating income by selling insights based on aggregated user data.</li>
+        </ul>
+    </div>
+<a href="qa.html" style="
+    all: unset;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    cursor: pointer;
+    background-color: #007BFF;
+    color: #ffffff;
+    padding: 12px 24px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    /* Mobile Responsiveness */
+    width: auto;
+    max-width: 100%;
+    margin: 10px;
+    text-align: center;
+" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+    Go to QA
+</a>
+</div>
+
+
+</body>
+</html>
